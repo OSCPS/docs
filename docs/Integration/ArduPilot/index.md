@@ -1,8 +1,8 @@
-# OSCP ArduPilot Driver
+# OSCP ArduPilot Driver [![](assets/images/ardupilot_logo.png){ .title-logo }](https://github.com/OSCPS/OSCP_Ardupilot){ target="_blank" title="OSCP ArduPilot driver on GitHub" aria-label="OSCP ArduPilot driver on GitHub" }
 
-`oscp_ardupilot` is a custom driver that integrates [OSCP IMU Products](https://www.oscp.com/technology){:target="_blank"} with ArduPilot. It processes and forwards OSCP IMU data to the ArduPilot EKF for sensor fusion, and includes serial communication handling along with sample `.hwdef` configurations for enabling support on compatible flight controllers.
+`OSCP_Ardupilot` is a custom driver that integrates [OSCP IMU Products](https://www.oscp.com/products){:target="_blank"} with ArduPilot. It processes and forwards OSCP IMU data to the ArduPilot EKF for sensor fusion, and includes serial communication handling along with sample `.hwdef` configurations for enabling support on compatible flight controllers.
 
-:material-github: [https://github.com/OSCPS/oscp_ardupilot](https://github.com/OSCPS/oscp_ardupilot){:target="_blank"}
+:material-github: [https://github.com/OSCPS/OSCP_Ardupilot](https://github.com/OSCPS/OSCP_Ardupilot){:target="_blank"}
 
 !!! note "Supported Flight Controllers"
     For a complete list of compatible flight controllers, refer to the [official ArduPilot autopilot documentation](https://ardupilot.org/copter/docs/common-autopilots.html){:target="_blank"}.
@@ -18,10 +18,10 @@ The ArduPilot fork includes the following four added files:
 
 | File | Description |
 |------|-------------|
-| `AP_ExternalAHRS_OSCP.h` | Declares the OSCP ExternalAHRS backend. |
 | `AP_ExternalAHRS_OSCP.cpp` | Implements the OSCP ExternalAHRS backend. |
-| `OSCP_common.h` | Header for the Craig McQueen COBS library used by OSCP. |
+| `AP_ExternalAHRS_OSCP.h` | Declares the OSCP ExternalAHRS backend. |
 | `OSCP_common.c` | Implementation of the Craig McQueen COBS library used by OSCP. |
+| `OSCP_common.h` | Header for the Craig McQueen COBS library used by OSCP. |
 
 ---
 

@@ -35,6 +35,9 @@ extra_css:
   - stylesheets/extra.css
   - stylesheets/oscp-table.css
 
+extra_javascript:
+  - javascripts/param-details.js
+
 markdown_extensions:
   - attr_list
   - def_list
@@ -159,3 +162,6 @@ nav:
       - Setup & Config: Integration/ArduPilot/setup.md
     - PX4 Driver:
       - Integration/PX4/index.md
+      - Installation: Integration/PX4/install.md
+      - Initialization: Integration/PX4/launch.md
+      - Setup & Config: Integration/PX4/setup.md

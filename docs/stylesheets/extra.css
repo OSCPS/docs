@@ -105,3 +105,27 @@
   color: var(--md-default-fg-color--light);
   margin: 0;
 }
+
+/* Keep file and parameter names in a table's first column from breaking mid-word.
+   Material lets inline code break anywhere, which splits names like "module.yaml"
+   when the column is narrow. Code still wraps at spaces. */
+.md-typeset table:not([class]) td:first-child code {
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+/* ArduPilot and PX4 logos next to the driver page titles. */
+.md-typeset .title-logo {
+  height: 1.2em;
+  vertical-align: middle;
+  margin-left: 0.3em;
+  border-radius: 0.15em;
+}
+
+/* ROS2 title logo: nudged up to line up with the heading text, and closer to it
+   (the badge has its own white padding) */
+.md-typeset .title-logo-ros2 {
+  position: relative;
+  top: -0.1em;
+  margin-left: 0;
+}

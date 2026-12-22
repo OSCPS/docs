@@ -20,8 +20,8 @@ Ready-made software for talking to an OSCP IMU, so you don't have to implement t
 
     IMU Drivers and configuration for ArduPilot-based applications
 
--   [__:material-clock-outline: PX4 Drivers__](PX4/index.md)
+-   [__:material-quadcopter: PX4__](PX4/index.md)
 
-    _PX4 support is in development - get in touch if it's on your roadmap_
+    IMU Drivers and configuration for PX4-based applications
 
 </div>

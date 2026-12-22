@@ -1,26 +1,16 @@
 # Full Parameter List
 
-Apply the following parameters in [Mission Planner](https://ardupilot.org/planner/){:target="_blank"} to enable [OSCP IMU Product](https://www.oscp.com/technology){:target="_blank"} support and establish communication between the flight controller and IMU product.
+Apply the following parameters in [Mission Planner](https://ardupilot.org/planner/){:target="_blank"} to enable [OSCP IMU Product](https://www.oscp.com/products){:target="_blank"} support and establish communication between the flight controller and IMU product.
 
 ---
 
 !!! warning "Important"
-    Ensure the `SERIALx_*` parameters correspond to the UART port connected to the __OSCP IMU__ via __InertialGate__, __MicroGate__, or a custom USB adapter. Replace `x` with the appropriate serial port number (e.g., `SERIAL1`, `SERIAL2`, `SERIAL3`).
+    Ensure the `SERIALx_*` parameters correspond to the UART port connected to the __OSCP IMU__. Replace `x` with the appropriate serial port number (e.g., `SERIAL1`, `SERIAL2`, `SERIAL3`).
 
 !!! tip "OSCP ExternalAHRS Setup"
     Ensure `EAHRS_TYPE = 15` is set to enable the OSCP IMU External AHRS backend.
 
 ---
-
-<script>
-function toggleParam(id) {
-  const el = document.getElementById(id);
-  if (el) {
-    el.open = true;
-    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  }
-}
-</script>
 
 ## Full Parameter List
 
@@ -28,21 +18,21 @@ Set the following parameters in Mission Planner to enable OSCP IMU support and e
 
 | Parameter | Value | Comment |
 |:----------|:-----:|:--------|
-| `AHRS_ORIENTATION` | 12 | <a href="#" onclick="toggleParam('ahrs-orientation'); return false;">Board Rotation</a> |
-| `ARMING_SKIPCHK` | 1048062 | <a href="#" onclick="toggleParam('arming-skipchk'); return false;" style="color: #e62922;">Skip Arming Checks</a> |
-| `COMPASS_EXTERNAL` | 2 | <a href="#" onclick="toggleParam('compass-external'); return false;">External compass</a> |
-| `COMPASS_USE1` | 1 | <a href="#" onclick="toggleParam('compass-use1'); return false;">Enable Primary Compass</a> |
-| `COMPASS_USE2, COMPASS_USE3, etc.` | 0 | <a href="#" onclick="toggleParam('compass-use-others'); return false;">Disable Additional Compasses</a> |
-| `EAHRS_RATE` | 500 | <a href="#" onclick="toggleParam('eahrs-rate'); return false;">External AHRS Rate</a> |
-| `EAHRS_SENSORS` | 10 | <a href="#" onclick="toggleParam('eahrs-sensors'); return false;">Sensor Mask</a> |
-| `EAHRS_TYPE` | 15 | <a href="#" onclick="toggleParam('eahrs-type'); return false;">OSCP IMU</a> |
-| `EK3_IMU_MASK` | 1 | <a href="#" onclick="toggleParam('ek3-imu-mask'); return false;">Primary IMU</a> |
-| `INS_ENABLE_MASK` | 1 | <a href="#" onclick="toggleParam('ins-enable-mask'); return false;">Enable Primary IMU</a> |
-| `INS_USE` | 1 | <a href="#" onclick="toggleParam('ins-use'); return false;">Use Primary IMU</a> |
-| `INS_USE2, INS_USE3, etc.` | 0 | <a href="#" onclick="toggleParam('ins-use-others'); return false;">Disable Additional IMUs</a> |
-| `SERIALx_BAUD` | 921 | <a href="#" onclick="toggleParam('serial-baud'); return false;">921600 Baud</a> |
-| `SERIALx_OPTIONS` | 0 | <a href="#" onclick="toggleParam('serial-options'); return false;">Default Options</a> |
-| `SERIALx_PROTOCOL` | 36 | <a href="#" onclick="toggleParam('serial-protocol'); return false;">OSCP Protocol</a> |
+| `AHRS_ORIENTATION` | 12 | <a href="#ahrs-orientation">Board Rotation</a> |
+| `ARMING_SKIPCHK` | 1048062 | <a href="#arming-skipchk" style="color: #e62922;">Skip Arming Checks</a> |
+| `COMPASS_EXTERNAL` | 2 | <a href="#compass-external">External compass</a> |
+| `COMPASS_USE1` | 1 | <a href="#compass-use1">Enable Primary Compass</a> |
+| `COMPASS_USE2, COMPASS_USE3, etc.` | 0 | <a href="#compass-use-others">Disable Additional Compasses</a> |
+| `EAHRS_RATE` | 500 | <a href="#eahrs-rate">External AHRS Rate</a> |
+| `EAHRS_SENSORS` | 10 | <a href="#eahrs-sensors">Sensor Mask</a> |
+| `EAHRS_TYPE` | 15 | <a href="#eahrs-type">OSCP IMU</a> |
+| `EK3_IMU_MASK` | 1 | <a href="#ek3-imu-mask">Primary IMU</a> |
+| `INS_ENABLE_MASK` | 1 | <a href="#ins-enable-mask">Enable Primary IMU</a> |
+| `INS_USE` | 1 | <a href="#ins-use">Use Primary IMU</a> |
+| `INS_USE2, INS_USE3, etc.` | 0 | <a href="#ins-use-others">Disable Additional IMUs</a> |
+| `SERIALx_BAUD` | 921 | <a href="#serial-baud">921600 Baud</a> |
+| `SERIALx_OPTIONS` | 0 | <a href="#serial-options">Default Options</a> |
+| `SERIALx_PROTOCOL` | 36 | <a href="#serial-protocol">OSCP Protocol</a> |
 
 ---
 
@@ -150,5 +140,5 @@ Connect your target flight controller with the OSCP IMU to Mission Planner, then
 !!! success ":material-rocket-launch: Configuration Complete"
     Your OSCP IMU is now configured and ready for operation.
     
-    For more OSCP IMU products, visit [www.oscp.com/technology](https://www.oscp.com/technology){:target="_blank"}.
+    For more OSCP IMU products, visit [oscp.com](https://www.oscp.com){:target="_blank"}.
 ---

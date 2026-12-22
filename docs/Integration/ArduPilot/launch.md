@@ -1,13 +1,13 @@
 # Launch & Usage
 
-Establish a serial connection between target flight controller and your [OSCP IMU Products](https://www.oscp.com/technology){:target="_blank"}, then verify it in [Mission Planner](https://ardupilot.org/planner/docs/mission-planner-installation.html){:target="_blank"} on either Linux or Windows.
+Establish a serial connection between target flight controller and your [OSCP IMU Products](https://www.oscp.com/products){:target="_blank"}, then verify it in [Mission Planner](https://ardupilot.org/planner/docs/mission-planner-installation.html){:target="_blank"} on either Linux or Windows.
 
 ### Find the Serial Port
 
 === "Linux"
 
     !!! warning "Important"
-        Ensure your adapter (InertialGate, MicroGate, or custom) is properly connected to both the flight controller and the OSCP IMU.
+        Ensure your [InertialGate, MicroGate, or other specialized adapters](../../Accessories/index.md) are properly connected to both the flight controller and the OSCP IMU.
 
     1. Connect the flight controller via USB.
     2. Open a terminal.
@@ -31,7 +31,7 @@ Establish a serial connection between target flight controller and your [OSCP IM
 === "Windows"
 
     !!! warning "Important"
-        Ensure your adapter (InertialGate, MicroGate, or custom) is properly connected to both the flight controller and the OSCP IMU.
+        Ensure your [InertialGate, MicroGate, or other specialized adapters](../../Accessories/index.md) are properly connected to both the flight controller and the OSCP IMU.
 
     1. Connect the flight controller via USB.
     2. Open __Device Manager__.
