@@ -1,6 +1,6 @@
 # Installation
 
-Build, compile, and flash ArduPilot firmware with [OSCP IMU Products](https://www.oscp.com/technology){:target="_blank"} on Linux or Windows.
+Build, compile, and flash ArduPilot firmware with [OSCP IMU Products](https://www.oscp.com/products){:target="_blank"} on Linux or Windows.
 
 ---
 
@@ -25,7 +25,7 @@ This integration is developed and tested on the following tools and platforms:
 -   [__:material-quadcopter: Mission Planner__](https://ardupilot.org/planner/docs/mission-planner-installation.html){:target="_blank"}
     -
     Ground control station for configuration and flight management.
--   [__:material-serial-port: OSCP IMU Hardware__](https://www.oscp.com/technology){:target="_blank"}
+-   [__:material-serial-port: OSCP IMU Hardware__](https://www.oscp.com/products){:target="_blank"}
     -
     External IMU sensor unit for integration testing.
 
@@ -80,8 +80,8 @@ This integration is developed and tested on the following tools and platforms:
 Clone the OSCP ArduPilot repository with required submodules:
 
 ```bash
-git clone --recurse-submodules https://github.com/OSCPS/oscp_ardupilot.git
-cd oscp_ardupilot
+git clone --recurse-submodules https://github.com/OSCPS/OSCP_Ardupilot.git
+cd OSCP_Ardupilot
 ```
 
 Install the ArduPilot build dependencies:
@@ -176,7 +176,7 @@ build/<BOARD_NAME>/bin/
       Use the directory path corresponding to your actual target flight controller board and username.
 
       ```bash
-      oscp_ardupilot/build/Pixhawk6C-bdshot/bin
+      OSCP_Ardupilot/build/Pixhawk6C-bdshot/bin
       ```
 
 ---
@@ -266,7 +266,7 @@ function openTab(tabName) {
             Use the directory path corresponding to your actual target flight controller board.
 
             ```bash
-            oscp_ardupilot/build/pixhawk6c-bdshot/bin/arducopter_with_bl.hex
+            OSCP_Ardupilot/build/pixhawk6c-bdshot/bin/arducopter_with_bl.hex
             ```
 
     4. Press __Download__ to flash the image.
@@ -331,7 +331,7 @@ function openTab(tabName) {
             Use the directory path corresponding to your actual target flight controller board.
 
             ```bash
-            oscp_ardupilot/build/Pixhawk6C-bdshot/bin/arducopter.apj
+            OSCP_Ardupilot/build/Pixhawk6C-bdshot/bin/arducopter.apj
 
             ```
 
